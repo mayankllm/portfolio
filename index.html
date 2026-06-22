@@ -1,0 +1,772 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content="Mayank Singh – B.Tech CSE at Lachoo Memorial College | AI & IoT Enthusiast | Open for Internship Roles"/>
+  <meta name="keywords"    content="Mayank Singh, portfolio, B.Tech CSE, Python, C, AI, IoT, Jodhpur, Lachoo Memorial College"/>
+  <meta name="author"      content="Mayank Singh"/>
+  <title>Mayank Singh | Portfolio</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,700;1,700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<!-- ═══ SCROLL PROGRESS ═══ -->
+<div class="scroll-progress" id="scrollProgress"></div>
+
+<!-- ═══ AURORA ═══ -->
+<div class="aurora" aria-hidden="true">
+  <div class="aurora-blob aurora-1"></div>
+  <div class="aurora-blob aurora-2"></div>
+  <div class="aurora-blob aurora-3"></div>
+</div>
+
+<!-- ═══ NOISE OVERLAY ═══ -->
+<div class="noise-overlay" aria-hidden="true"></div>
+
+<!-- ═══ CURSOR ═══ -->
+<div class="cursor" id="cursor"></div>
+<div class="cursor-follower" id="cursorFollower"><div class="cursor-inner"></div></div>
+
+<!-- ═══ LOADER ═══ -->
+<div class="loader" id="loader">
+  <div class="loader-content">
+    <div class="loader-initials">MS</div>
+    <div class="loader-progress-wrap">
+      <div class="loader-bar"><div class="loader-fill" id="loaderFill"></div></div>
+      <span class="loader-pct" id="loaderPct">0%</span>
+    </div>
+    <p class="loader-tagline">Crafting your experience…</p>
+  </div>
+</div>
+
+<!-- ═══ TOAST ═══ -->
+<div class="toast-container" id="toastContainer"></div>
+
+<!-- ═══ PROJECT MODAL ═══ -->
+<div class="modal-overlay" id="modalOverlay">
+  <div class="modal" id="modal" role="dialog" aria-modal="true">
+    <button class="modal-close" id="modalClose" aria-label="Close modal">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+    </button>
+    <div class="modal-body" id="modalBody"></div>
+  </div>
+</div>
+
+<!-- ═══ NAVBAR ═══ -->
+<nav class="navbar" id="navbar">
+  <a href="#home" class="nav-logo" aria-label="Home">M<span class="gold">S</span></a>
+
+  <ul class="nav-links" id="navLinks" role="navigation">
+    <li><a href="#home"       class="nav-link" data-section="home">Home</a></li>
+    <li><a href="#about"      class="nav-link" data-section="about">About</a></li>
+    <li><a href="#experience" class="nav-link" data-section="experience">Experience</a></li>
+    <li><a href="#skills"     class="nav-link" data-section="skills">Skills</a></li>
+    <li><a href="#projects"   class="nav-link" data-section="projects">Projects</a></li>
+    <li><a href="#contact"    class="nav-link" data-section="contact">Contact</a></li>
+  </ul>
+
+  <a href="mailto:mayank.s.31r@gmail.com" class="nav-cta magnetic-btn" id="navHireBtn">
+    <span>Hire Me</span>
+    <div class="btn-gooey-bg">
+      <div class="gooey-blob-1"></div>
+      <div class="gooey-blob-2"></div>
+      <div class="gooey-blob-3"></div>
+    </div>
+  </a>
+
+  <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- Mobile overlay -->
+<div class="mobile-overlay" id="mobileOverlay"></div>
+
+<!-- ═══════════════════════════════════════════
+     HERO
+═══════════════════════════════════════════ -->
+<section class="hero" id="home">
+  <div class="hero-bg-grid" aria-hidden="true"></div>
+  <div class="particles" id="particles" aria-hidden="true"></div>
+  <div class="hero-glow-orb orb-1" aria-hidden="true"></div>
+  <div class="hero-glow-orb orb-2" aria-hidden="true"></div>
+
+  <div class="hero-content">
+    <div class="hero-tag">
+      <span class="tag-dot"></span>
+      Available for Internship &amp; Collaboration
+    </div>
+
+    <h1 class="hero-title">
+      <span class="hero-greeting">Hello, I'm</span>
+      <span class="hero-name glitch" data-text="Mayank Singh" id="heroName">Mayank<br><em>Singh</em></span>
+    </h1>
+
+    <div class="hero-role-wrap">
+      <span class="hero-role" id="roleText"></span>
+      <span class="role-cursor" aria-hidden="true">|</span>
+    </div>
+
+    <p class="hero-bio">
+      B.Tech CSE undergrad at <strong>Lachoo Memorial College, Jodhpur</strong> ·
+      School Topper · 2<sup>nd</sup> Rank Sem 1 · Building tomorrow's tech today.
+    </p>
+
+    <div class="hero-btns">
+      <a href="#projects" class="btn btn-gold magnetic-btn" id="viewWorkBtn">
+        <span class="btn-label">View My Work</span>
+        <span class="btn-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </span>
+        <div class="btn-gooey-bg">
+          <div class="gooey-blob-1"></div>
+          <div class="gooey-blob-2"></div>
+          <div class="gooey-blob-3"></div>
+        </div>
+        <span class="btn-ripple"></span>
+      </a>
+      <a href="mailto:mayank.s.31r@gmail.com" class="btn btn-outline magnetic-btn" id="emailHeroBtn">
+        <span class="btn-label">Email Me</span>
+      </a>
+    </div>
+
+    <div class="hero-stats">
+      <div class="stat">
+        <span class="stat-num" data-count="2">0</span><sup class="stat-sup gold">nd</sup>
+        <span class="stat-lbl">College Rank</span>
+      </div>
+      <span class="stat-sep" aria-hidden="true"></span>
+      <div class="stat">
+        <span class="stat-num" data-count="4">0</span><sup class="stat-sup gold">+</sup>
+        <span class="stat-lbl">Projects Done</span>
+      </div>
+      <span class="stat-sep" aria-hidden="true"></span>
+      <div class="stat">
+        <span class="stat-num" data-count="3">0</span><sup class="stat-sup gold">+</sup>
+        <span class="stat-lbl">Leadership Roles</span>
+      </div>
+    </div>
+
+    <!-- Social row -->
+    <div class="hero-socials">
+      <a href="https://www.instagram.com/mayank._singh31/" target="_blank" rel="noopener noreferrer" class="hero-social-link" aria-label="Instagram" id="heroInsta">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+        <span>@mayank._singh31</span>
+      </a>
+      <a href="https://www.snapchat.com/add/mayanksingh3.1" target="_blank" rel="noopener noreferrer" class="hero-social-link" aria-label="Snapchat" id="heroSnap">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.206.793c.99 0 4.347.276 5.93 3.821.529 1.193.403 3.219.299 4.847l-.003.06c-.012.18-.022.345-.03.51.075.045.203.09.401.09.3-.016.659-.12 1.033-.301.165-.088.344-.104.464-.104.182 0 .359.029.509.09.45.149.734.479.734.838.015.449-.39.839-1.213 1.168-.089.029-.209.075-.344.119-.45.135-1.139.36-1.333.81-.09.224-.061.524.12.868l.015.015c.06.136 1.526 3.475 4.791 4.014.255.044.435.27.42.509 0 .075-.015.149-.045.225-.24.569-1.273.988-3.146 1.271-.059.091-.12.375-.164.57-.029.179-.074.36-.134.553-.076.271-.27.405-.555.405h-.03c-.135 0-.313-.031-.538-.074-.36-.075-.765-.135-1.273-.135-.3 0-.599.015-.913.074-.6.104-1.123.464-1.723.884-.853.599-1.826 1.288-3.294 1.288-.06 0-.119-.015-.18-.015h-.149c-1.468 0-2.427-.675-3.279-1.288-.599-.42-1.107-.779-1.707-.884-.314-.045-.629-.074-.928-.074-.54 0-.958.089-1.272.149-.211.043-.391.074-.54.074-.374 0-.523-.224-.583-.42-.061-.192-.09-.389-.135-.567-.046-.181-.105-.494-.166-.57-1.918-.222-2.95-.642-3.189-1.226-.031-.063-.052-.15-.052-.225-.015-.243.165-.465.42-.509 3.264-.54 4.73-3.879 4.791-4.02l.016-.029c.18-.345.224-.645.119-.869-.195-.434-.884-.658-1.332-.809-.121-.029-.24-.074-.346-.119-1.107-.435-1.257-.93-1.197-1.273.09-.479.674-.793 1.168-.793.146 0 .27.029.383.074.42.194.789.3 1.104.3.234 0 .384-.06.465-.105l-.046-.569c-.098-1.626-.225-3.651.307-4.837C7.392 1.077 10.739.807 11.727.807l.419-.015h.06z"/></svg>
+        <span>mayanksingh3.1</span>
+      </a>
+    </div>
+  </div>
+
+  <div class="hero-visual" aria-hidden="true">
+    <!-- Avatar card -->
+    <div class="avatar-card">
+      <div class="avatar-glow"></div>
+      <div class="avatar-border">
+        <div class="avatar-inner">
+          <div class="avatar-placeholder">
+            <svg viewBox="0 0 100 110" fill="none">
+              <circle cx="50" cy="38" r="24" fill="#C9A84C" opacity=".1" stroke="#C9A84C" stroke-width="1.5"/>
+              <path d="M8 108c0-23.2 19-42 42-42s42 18.8 42 42" fill="#C9A84C" opacity=".07" stroke="#C9A84C" stroke-width="1.5"/>
+            </svg>
+            <span class="avatar-text">MS</span>
+          </div>
+        </div>
+      </div>
+      <!-- Floating chips -->
+      <div class="chip chip-1">🎓 B.Tech CSE</div>
+      <div class="chip chip-2">📍 Jodhpur, IN</div>
+      <div class="chip chip-3">⚡ Open to Intern</div>
+    </div>
+
+    <!-- Orbiting tech pills -->
+    <div class="orbit orbit-1"><span class="orbit-pill">Python</span></div>
+    <div class="orbit orbit-2"><span class="orbit-pill">AI / ML</span></div>
+    <div class="orbit orbit-3"><span class="orbit-pill">IoT</span></div>
+    <div class="orbit orbit-4"><span class="orbit-pill">C Lang</span></div>
+  </div>
+
+  <a href="#about" class="scroll-cue" id="scrollCue" aria-label="Scroll to about section">
+    <span class="scroll-cue-text">Scroll</span>
+    <span class="scroll-cue-wheel"><span></span></span>
+  </a>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     ABOUT
+═══════════════════════════════════════════ -->
+<section class="section about-section" id="about">
+  <div class="container">
+    <div class="sec-header reveal">
+      <span class="sec-tag">Who I Am</span>
+      <h2 class="sec-title">About <span class="gold">Me</span></h2>
+      <div class="sec-line"></div>
+    </div>
+
+    <div class="about-grid">
+      <div class="about-left reveal">
+        <div class="about-avatar-wrap">
+          <div class="about-avatar">
+            <div class="about-av-inner">
+              <span class="about-av-text">MS</span>
+            </div>
+            <div class="about-av-ring ring-a"></div>
+            <div class="about-av-ring ring-b"></div>
+          </div>
+          <div class="rank-badge">
+            <span class="rank-num">2<sup>nd</sup></span>
+            <span class="rank-lbl">College<br>Rank · Sem 1</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="about-right reveal">
+        <h3 class="about-tagline">Turning <span class="gold">curiosity</span> into code &amp; ideas into <span class="gold">impact</span></h3>
+
+        <p class="about-text">
+          I'm <strong>Mayank Singh</strong>, a B.Tech CSE undergraduate at
+          <strong>Lachoo Memorial College of Science &amp; Technology, Jodhpur</strong>.
+          I achieved <strong>school topper</strong> and secured <strong>2nd rank</strong> in my first college semester.
+        </p>
+        <p class="about-text">
+          My passion lies in <strong>Artificial Intelligence</strong>, <strong>IoT solutions</strong>, and
+          applied mathematics. An active member of the <strong>Tech Sphere Club</strong>, I thrive
+          at the intersection of technology, creativity, and leadership.
+        </p>
+
+        <div class="about-facts">
+          <div class="fact"><span class="fact-l">Name</span><span class="fact-r">Mayank Singh</span></div>
+          <div class="fact"><span class="fact-l">College</span><span class="fact-r">LMCST, Jodhpur</span></div>
+          <div class="fact"><span class="fact-l">Degree</span><span class="fact-r">B.Tech CSE</span></div>
+          <div class="fact"><span class="fact-l">Email</span><span class="fact-r"><a href="mailto:mayank.s.31r@gmail.com" class="fact-link">mayank.s.31r@gmail.com</a></span></div>
+          <div class="fact"><span class="fact-l">Location</span><span class="fact-r">Jodhpur, Rajasthan 🇮🇳</span></div>
+          <div class="fact"><span class="fact-l">Status</span><span class="fact-r status-open">● Open to Intern</span></div>
+        </div>
+
+        <div class="about-btns">
+          <a href="mailto:mayank.s.31r@gmail.com" class="btn btn-gold magnetic-btn" id="aboutEmailBtn">
+            <span class="btn-label">Get In Touch</span>
+            <span class="btn-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></span>
+            <div class="btn-gooey-bg">
+              <div class="gooey-blob-1"></div>
+              <div class="gooey-blob-2"></div>
+              <div class="gooey-blob-3"></div>
+            </div>
+            <span class="btn-ripple"></span>
+          </a>
+          <a href="#projects" class="btn btn-outline magnetic-btn" id="aboutProjectsBtn">
+            <span class="btn-label">See Projects</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     EXPERIENCE
+═══════════════════════════════════════════ -->
+<section class="section exp-section" id="experience">
+  <div class="container">
+    <div class="sec-header reveal">
+      <span class="sec-tag">What I've Done</span>
+      <h2 class="sec-title">Experience &amp; <span class="gold">Leadership</span></h2>
+      <div class="sec-line"></div>
+    </div>
+
+    <div class="timeline">
+      <div class="timeline-progress" id="timelineProgress"></div>
+
+      <div class="tl-item reveal" id="tl1">
+        <div class="tl-dot"></div>
+        <div class="tl-card" tabindex="0">
+          <div class="tl-head">
+            <span class="tl-icon">💼</span>
+            <div class="tl-meta">
+              <h3 class="tl-role">Project Strategy &amp; Co-Creator</h3>
+              <span class="tl-org">SIN Education and Technology Pvt Ltd</span>
+            </div>
+            <span class="tl-badge">Internship</span>
+          </div>
+          <p class="tl-desc">Pitched <strong class="gold">"InterConnect"</strong> — a one-stop career ecosystem designed to solve real-world career navigation challenges for students.</p>
+          <ul class="tl-list">
+            <li>Conducted deep user research &amp; designed a structured platform concept</li>
+            <li>Developed a technical roadmap with peers Dinesh Goyal &amp; Himesh Kumar</li>
+            <li>Secured <strong>2nd position</strong> during the internship presentation</li>
+            <li>Project officially advancing to <strong>college-level execution phase</strong></li>
+          </ul>
+          <div class="tl-tags">
+            <span class="tl-tag">Product Strategy</span>
+            <span class="tl-tag">User Research</span>
+            <span class="tl-tag">Technical Roadmap</span>
+            <span class="tl-tag gold-tag">🏆 2nd Place</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="tl-item reveal" id="tl2">
+        <div class="tl-dot"></div>
+        <div class="tl-card" tabindex="0">
+          <div class="tl-head">
+            <span class="tl-icon">🎤</span>
+            <div class="tl-meta">
+              <h3 class="tl-role">Lead Organizer &amp; Panelist</h3>
+              <span class="tl-org">Lachoo Memorial College</span>
+            </div>
+            <span class="tl-badge tl-badge-gold">Feb 24, 2026</span>
+          </div>
+          <p class="tl-desc">Organized and led a <strong>4-person college panel discussion</strong> titled <strong class="gold">"From Coding to Prompting"</strong> — exploring the evolution of software development in the age of AI.</p>
+          <ul class="tl-list">
+            <li>Authored the full event script and structured Q&amp;A format</li>
+            <li>Explored the shift from traditional programming to prompt engineering</li>
+            <li>Led a team of 4 peers through the complete event</li>
+          </ul>
+          <div class="tl-tags">
+            <span class="tl-tag">Public Speaking</span>
+            <span class="tl-tag">Event Organization</span>
+            <span class="tl-tag">AI Discussion</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="tl-item reveal" id="tl3">
+        <div class="tl-dot"></div>
+        <div class="tl-card" tabindex="0">
+          <div class="tl-head">
+            <span class="tl-icon">🏛️</span>
+            <div class="tl-meta">
+              <h3 class="tl-role">Industrial Visit Participant</h3>
+              <span class="tl-org">IIT Jodhpur</span>
+            </div>
+            <span class="tl-badge">Academic</span>
+          </div>
+          <p class="tl-desc">Participated in a professional industrial visit at <strong>IIT Jodhpur</strong>, exploring advanced hardware labs, research facilities, and industry-standard engineering practices.</p>
+          <div class="tl-tags">
+            <span class="tl-tag">IIT Jodhpur</span>
+            <span class="tl-tag">Hardware Labs</span>
+            <span class="tl-tag">Industry Standards</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="tl-item reveal" id="tl4">
+        <div class="tl-dot"></div>
+        <div class="tl-card" tabindex="0">
+          <div class="tl-head">
+            <span class="tl-icon">💡</span>
+            <div class="tl-meta">
+              <h3 class="tl-role">Startup Ecosystem Explorer</h3>
+              <span class="tl-org">iStart Nest, Jodhpur</span>
+            </div>
+            <span class="tl-badge">Visit</span>
+          </div>
+          <p class="tl-desc">Visited <strong>iStart Nest</strong>, Jodhpur — a hub for entrepreneurs and innovators — gaining deep inspiration for building real-world AI and technology solutions. <em class="gold">"Today's ideas are tomorrow's innovations."</em></p>
+          <div class="tl-tags">
+            <span class="tl-tag">Entrepreneurship</span>
+            <span class="tl-tag">Startup India</span>
+            <span class="tl-tag">Innovation</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     SKILLS
+═══════════════════════════════════════════ -->
+<section class="section skills-section" id="skills">
+  <div class="container">
+    <div class="sec-header reveal">
+      <span class="sec-tag">What I Know</span>
+      <h2 class="sec-title">My <span class="gold">Skills</span></h2>
+      <div class="sec-line"></div>
+    </div>
+
+    <div class="skill-filters reveal">
+      <button class="sf-btn active" data-cat="all"  id="sfAll">All</button>
+      <button class="sf-btn"        data-cat="tech" id="sfTech">Technical</button>
+      <button class="sf-btn"        data-cat="ai"   id="sfAI">AI &amp; IoT</button>
+      <button class="sf-btn"        data-cat="soft" id="sfSoft">Soft Skills</button>
+    </div>
+
+    <div class="skills-grid" id="skillsGrid">
+      <!-- Technical -->
+      <div class="sk-card reveal" data-cat="tech" id="sk1"><div class="spotlight"></div>
+        <div class="sk-top"><span class="sk-emoji">🐍</span><span class="sk-name">Python</span><span class="sk-pct">82%</span></div>
+        <div class="sk-bar"><div class="sk-fill" data-w="82"></div></div>
+      </div>
+      <div class="sk-card reveal" data-cat="tech" id="sk2"><div class="spotlight"></div>
+        <div class="sk-top"><span class="sk-emoji">⚙️</span><span class="sk-name">C Programming</span><span class="sk-pct">78%</span></div>
+        <div class="sk-bar"><div class="sk-fill" data-w="78"></div></div>
+      </div>
+      <div class="sk-card reveal" data-cat="tech" id="sk3"><div class="spotlight"></div>
+        <div class="sk-top"><span class="sk-emoji">🧮</span><span class="sk-name">Applied Mathematics</span><span class="sk-pct">85%</span></div>
+        <div class="sk-bar"><div class="sk-fill" data-w="85"></div></div>
+      </div>
+      <div class="sk-card reveal" data-cat="tech" id="sk4"><div class="spotlight"></div>
+        <div class="sk-top"><span class="sk-emoji">🏗️</span><span class="sk-name">App Architecture</span><span class="sk-pct">70%</span></div>
+        <div class="sk-bar"><div class="sk-fill" data-w="70"></div></div>
+      </div>
+      <div class="sk-card reveal" data-cat="tech" id="sk5"><div class="spotlight"></div>
+        <div class="sk-top"><span class="sk-emoji">🔢</span><span class="sk-name">Algorithm Logic</span><span class="sk-pct">75%</span></div>
+        <div class="sk-bar"><div class="sk-fill" data-w="75"></div></div>
+      </div>
+      <!-- AI & IoT -->
+      <div class="sk-card reveal" data-cat="ai" id="sk6"><div class="spotlight"></div>
+        <div class="sk-top"><span class="sk-emoji">🤖</span><span class="sk-name">Artificial Intelligence</span><span class="sk-pct">72%</span></div>
+        <div class="sk-bar"><div class="sk-fill" data-w="72"></div></div>
+      </div>
+      <div class="sk-card reveal" data-cat="ai" id="sk7"><div class="spotlight"></div>
+        <div class="sk-top"><span class="sk-emoji">📡</span><span class="sk-name">IoT Solutions</span><span class="sk-pct">68%</span></div>
+        <div class="sk-bar"><div class="sk-fill" data-w="68"></div></div>
+      </div>
+      <!-- Soft Skills -->
+      <div class="sk-card reveal" data-cat="soft" id="sk8"><div class="spotlight"></div>
+        <div class="sk-top"><span class="sk-emoji">🎯</span><span class="sk-name">Product Strategy</span><span class="sk-pct">88%</span></div>
+        <div class="sk-bar"><div class="sk-fill" data-w="88"></div></div>
+      </div>
+      <div class="sk-card reveal" data-cat="soft" id="sk9"><div class="spotlight"></div>
+        <div class="sk-top"><span class="sk-emoji">🗣️</span><span class="sk-name">Public Speaking</span><span class="sk-pct">85%</span></div>
+        <div class="sk-bar"><div class="sk-fill" data-w="85"></div></div>
+      </div>
+      <div class="sk-card reveal" data-cat="soft" id="sk10"><div class="spotlight"></div>
+        <div class="sk-top"><span class="sk-emoji">📢</span><span class="sk-name">Technical Pitching</span><span class="sk-pct">90%</span></div>
+        <div class="sk-bar"><div class="sk-fill" data-w="90"></div></div>
+      </div>
+      <div class="sk-card reveal" data-cat="soft" id="sk11"><div class="spotlight"></div>
+        <div class="sk-top"><span class="sk-emoji">🤝</span><span class="sk-name">Team Collaboration</span><span class="sk-pct">92%</span></div>
+        <div class="sk-bar"><div class="sk-fill" data-w="92"></div></div>
+      </div>
+      <div class="sk-card reveal" data-cat="soft" id="sk12"><div class="spotlight"></div>
+        <div class="sk-top"><span class="sk-emoji">📅</span><span class="sk-name">Event Organization</span><span class="sk-pct">87%</span></div>
+        <div class="sk-bar"><div class="sk-fill" data-w="87"></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     PROJECTS
+═══════════════════════════════════════════ -->
+<section class="section projects-section" id="projects">
+  <div class="container">
+    <div class="sec-header reveal">
+      <span class="sec-tag">What I've Built</span>
+      <h2 class="sec-title">My <span class="gold">Projects</span></h2>
+      <div class="sec-line"></div>
+    </div>
+
+    <div class="projects-grid">
+
+      <!-- LibroSync -->
+      <div class="proj-card reveal featured" id="proj1"
+           data-title="LibroSync"
+           data-emoji="📚"
+           data-tags="Python,C,IoT,Automation"
+           data-desc="An automated smart library notification system designed to streamline campus operations at LMCST, Jodhpur. Built functional code and a full pitch deck to reduce manual overhead and improve the student experience."
+           data-bullets="Automated due-date notifications via Python scripts|Campus-wide integration architecture designed|Complete pitch deck and functional prototype built|Tech Stack: Python, C">
+        <div class="proj-img">
+          <div class="proj-bg pb1"><div class="proj-grid-pattern"></div></div>
+          <span class="proj-emoji" aria-hidden="true">📚</span>
+          <div class="proj-hover-overlay">
+            <button class="proj-view-btn" data-project="proj1" aria-label="View LibroSync details">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+              View Details
+            </button>
+          </div>
+          <span class="proj-featured-badge">⭐ Featured</span>
+        </div>
+        <div class="proj-body">
+          <div class="proj-tags-row"><span class="ptag">Python</span><span class="ptag">C</span><span class="ptag">IoT</span></div>
+          <h3 class="proj-title">LibroSync</h3>
+          <p class="proj-summary">Automated smart library notification system to streamline campus operations at LMCST.</p>
+          <button class="proj-cta" data-project="proj1">Explore Project →</button>
+        </div>
+      </div>
+
+      <!-- Lost & Found -->
+      <div class="proj-card reveal" id="proj2"
+           data-title="Lost &amp; Found Campus"
+           data-emoji="🔍"
+           data-tags="App Architecture,Python,Campus Tech"
+           data-desc="A localized digital application to help students efficiently track, report, and recover lost items on campus. Conceptualized the complete application architecture and user flow from scratch."
+           data-bullets="Real-time item reporting &amp; tracking system|Student-centric UX design and flow|Full application architecture designed|Conceptualized for LMCST campus use">
+        <div class="proj-img">
+          <div class="proj-bg pb2"><div class="proj-grid-pattern"></div></div>
+          <span class="proj-emoji" aria-hidden="true">🔍</span>
+          <div class="proj-hover-overlay">
+            <button class="proj-view-btn" data-project="proj2" aria-label="View Lost and Found details">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+              View Details
+            </button>
+          </div>
+        </div>
+        <div class="proj-body">
+          <div class="proj-tags-row"><span class="ptag">Architecture</span><span class="ptag">Python</span><span class="ptag">Campus</span></div>
+          <h3 class="proj-title">Lost &amp; Found Campus</h3>
+          <p class="proj-summary">Localized campus app to help students report and recover lost items efficiently.</p>
+          <button class="proj-cta" data-project="proj2">Explore Project →</button>
+        </div>
+      </div>
+
+      <!-- InterConnect -->
+      <div class="proj-card reveal" id="proj3"
+           data-title="InterConnect"
+           data-emoji="🌐"
+           data-tags="Product Design,Career Tech,SIN Education"
+           data-desc="A one-stop career ecosystem for students — solving real-world career navigation challenges. Pitched at SIN Education internship, secured 2nd position and the project is now advancing to college-level execution phase."
+           data-bullets="One-stop platform for student career navigation|Deep user research and platform concept designed|Secured 🏆 2nd position at internship pitch|Advancing to college-level execution phase|Co-created with Dinesh Goyal &amp; Himesh Kumar">
+        <div class="proj-img">
+          <div class="proj-bg pb3"><div class="proj-grid-pattern"></div></div>
+          <span class="proj-emoji" aria-hidden="true">🌐</span>
+          <div class="proj-hover-overlay">
+            <button class="proj-view-btn" data-project="proj3" aria-label="View InterConnect details">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+              View Details
+            </button>
+          </div>
+          <span class="proj-featured-badge" style="background:rgba(201,168,76,.18)">🏆 2nd Place</span>
+        </div>
+        <div class="proj-body">
+          <div class="proj-tags-row"><span class="ptag">Product Design</span><span class="ptag">Career Tech</span></div>
+          <h3 class="proj-title">InterConnect</h3>
+          <p class="proj-summary">Career ecosystem platform for students — 2nd place at SIN Education internship, advancing to execution.</p>
+          <button class="proj-cta" data-project="proj3">Explore Project →</button>
+        </div>
+      </div>
+
+      <!-- Panel Discussion -->
+      <div class="proj-card reveal" id="proj4"
+           data-title='"From Coding to Prompting"'
+           data-emoji="🎤"
+           data-tags="Public Speaking,AI Panel,Leadership"
+           data-desc="Led and organized a 4-person college panel discussion on February 24, 2026, exploring the evolution of software development in the age of AI and prompt engineering at Lachoo Memorial College."
+           data-bullets="Organized &amp; led a 4-person panel at LMCST|Full event script and Q&amp;A format authored|Explored AI &amp; prompt engineering evolution|Held on February 24, 2026">
+        <div class="proj-img">
+          <div class="proj-bg pb4"><div class="proj-grid-pattern"></div></div>
+          <span class="proj-emoji" aria-hidden="true">🎤</span>
+          <div class="proj-hover-overlay">
+            <button class="proj-view-btn" data-project="proj4" aria-label="View panel discussion details">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+              View Details
+            </button>
+          </div>
+        </div>
+        <div class="proj-body">
+          <div class="proj-tags-row"><span class="ptag">Speaking</span><span class="ptag">AI Panel</span><span class="ptag">Leadership</span></div>
+          <h3 class="proj-title">"From Coding to Prompting"</h3>
+          <p class="proj-summary">Led a 4-person college panel on AI evolution in software development — Feb 24, 2026.</p>
+          <button class="proj-cta" data-project="proj4">View Details →</button>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     EXTRACURRICULARS
+═══════════════════════════════════════════ -->
+<section class="section extras-section" id="extras">
+  <div class="container">
+    <div class="sec-header reveal">
+      <span class="sec-tag">Beyond The Screen</span>
+      <h2 class="sec-title">Extra<span class="gold">curriculars</span></h2>
+      <div class="sec-line"></div>
+    </div>
+    <div class="extras-grid">
+      <div class="extra-card reveal" id="ex1">
+        <div class="extra-icon-wrap">⚙️</div>
+        <h3 class="extra-title">Tech Sphere Club</h3>
+        <p class="extra-text">Active member focusing on technical publications and IoT innovations. Driving engineering culture at LMCST.</p>
+      </div>
+      <div class="extra-card reveal" id="ex2">
+        <div class="extra-icon-wrap">🏏</div>
+        <h3 class="extra-title">Sports</h3>
+        <p class="extra-text">Active in <strong>Cricket</strong> (academic reporting), <strong>Football</strong>, and <strong>Handball</strong>. Sports teach discipline, strategy &amp; teamwork.</p>
+      </div>
+      <div class="extra-card reveal" id="ex3"
+           data-link="https://www.instagram.com/mayank._singh31/"
+           style="cursor:pointer">
+        <div class="extra-icon-wrap">🎮</div>
+        <h3 class="extra-title">ffxlachoo · Gaming Community</h3>
+        <p class="extra-text">Organizes <strong>Free Fire MAX</strong> Battle Royale competitive tournaments within the Lachoo community under <strong>ffxlachoo</strong>.</p>
+        <span class="extra-link-hint">↗ View on Instagram</span>
+      </div>
+      <div class="extra-card reveal" id="ex4">
+        <div class="extra-icon-wrap">🤖</div>
+        <h3 class="extra-title">AI Enthusiast</h3>
+        <p class="extra-text">Passionate about applying AI to transform complex real-world problems into practical, streamlined digital solutions.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     CONTACT
+═══════════════════════════════════════════ -->
+<section class="section contact-section" id="contact">
+  <div class="container">
+    <div class="sec-header reveal">
+      <span class="sec-tag">Get In Touch</span>
+      <h2 class="sec-title">Let's <span class="gold">Connect</span></h2>
+      <div class="sec-line"></div>
+    </div>
+
+    <div class="contact-grid">
+      <!-- Info -->
+      <div class="contact-info reveal">
+        <h3 class="contact-sub">Open for <span class="gold">internships</span> &amp; collaborations 🚀</h3>
+        <p class="contact-text">Whether it's an internship, a cool project idea, or just a conversation about AI and tech — I'm always happy to connect!</p>
+
+        <div class="contact-links">
+          <a href="mailto:mayank.s.31r@gmail.com" class="clink-row" id="cEmail" aria-label="Email Mayank">
+            <div class="clink-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            </div>
+            <div class="clink-body">
+              <span class="clink-label">Email</span>
+              <span class="clink-value">mayank.s.31r@gmail.com</span>
+            </div>
+            <span class="clink-arrow">↗</span>
+          </a>
+
+          <a href="https://www.instagram.com/mayank._singh31/" target="_blank" rel="noopener noreferrer" class="clink-row" id="cInsta" aria-label="Instagram">
+            <div class="clink-icon">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+            </div>
+            <div class="clink-body">
+              <span class="clink-label">Instagram</span>
+              <span class="clink-value">@mayank._singh31</span>
+            </div>
+            <span class="clink-arrow">↗</span>
+          </a>
+
+          <a href="https://www.snapchat.com/add/mayanksingh3.1" target="_blank" rel="noopener noreferrer" class="clink-row" id="cSnap" aria-label="Snapchat">
+            <div class="clink-icon">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.206.793c.99 0 4.347.276 5.93 3.821.529 1.193.403 3.219.299 4.847l-.003.06c-.012.18-.022.345-.03.51.075.045.203.09.401.09.3-.016.659-.12 1.033-.301.165-.088.344-.104.464-.104.182 0 .359.029.509.09.45.149.734.479.734.838.015.449-.39.839-1.213 1.168-.089.029-.209.075-.344.119-.45.135-1.139.36-1.333.81-.09.224-.061.524.12.868l.015.015c.06.136 1.526 3.475 4.791 4.014.255.044.435.27.42.509 0 .075-.015.149-.045.225-.24.569-1.273.988-3.146 1.271-.059.091-.12.375-.164.57-.029.179-.074.36-.134.553-.076.271-.27.405-.555.405h-.03c-.135 0-.313-.031-.538-.074-.36-.075-.765-.135-1.273-.135-.3 0-.599.015-.913.074-.6.104-1.123.464-1.723.884-.853.599-1.826 1.288-3.294 1.288-.06 0-.119-.015-.18-.015h-.149c-1.468 0-2.427-.675-3.279-1.288-.599-.42-1.107-.779-1.707-.884-.314-.045-.629-.074-.928-.074-.54 0-.958.089-1.272.149-.211.043-.391.074-.54.074-.374 0-.523-.224-.583-.42-.061-.192-.09-.389-.135-.567-.046-.181-.105-.494-.166-.57-1.918-.222-2.95-.642-3.189-1.226-.031-.063-.052-.15-.052-.225-.015-.243.165-.465.42-.509 3.264-.54 4.73-3.879 4.791-4.02l.016-.029c.18-.345.224-.645.119-.869-.195-.434-.884-.658-1.332-.809-.121-.029-.24-.074-.346-.119-1.107-.435-1.257-.93-1.197-1.273.09-.479.674-.793 1.168-.793.146 0 .27.029.383.074.42.194.789.3 1.104.3.234 0 .384-.06.465-.105l-.046-.569c-.098-1.626-.225-3.651.307-4.837C7.392 1.077 10.739.807 11.727.807l.419-.015h.06z"/></svg>
+            </div>
+            <div class="clink-body">
+              <span class="clink-label">Snapchat</span>
+              <span class="clink-value">mayanksingh3.1</span>
+            </div>
+            <span class="clink-arrow">↗</span>
+          </a>
+
+          <a href="https://www.linkedin.com/in/mayank-singh-b3b5b92b8/" target="_blank" rel="noopener noreferrer" class="clink-row" id="cLinkedIn" aria-label="LinkedIn">
+            <div class="clink-icon">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+            </div>
+            <div class="clink-body">
+              <span class="clink-label">LinkedIn</span>
+              <span class="clink-value">Mayank Singh</span>
+            </div>
+            <span class="clink-arrow">↗</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Form -->
+      <div class="contact-form-wrap reveal">
+        <form class="contact-form" id="contactForm" novalidate>
+          <div class="form-row">
+            <div class="form-field">
+              <label for="nameIn" class="field-label">Your Name</label>
+              <input type="text" id="nameIn" class="field-input" placeholder="e.g. Rahul Sharma" required autocomplete="name"/>
+              <span class="field-err" id="nameErr"></span>
+            </div>
+            <div class="form-field">
+              <label for="emailIn" class="field-label">Your Email</label>
+              <input type="email" id="emailIn" class="field-input" placeholder="you@email.com" required autocomplete="email"/>
+              <span class="field-err" id="emailErr"></span>
+            </div>
+          </div>
+          <div class="form-field">
+            <label for="subjectIn" class="field-label">Subject</label>
+            <input type="text" id="subjectIn" class="field-input" placeholder="Internship Opportunity / Project Collaboration" required/>
+            <span class="field-err" id="subjectErr"></span>
+          </div>
+          <div class="form-field">
+            <label for="msgIn" class="field-label">Message</label>
+            <textarea id="msgIn" class="field-input field-textarea" placeholder="Tell me about the opportunity or your idea…" rows="5" required></textarea>
+            <span class="field-err" id="msgErr"></span>
+          </div>
+          <button type="submit" class="btn btn-gold btn-full magnetic-btn" id="submitBtn">
+            <span class="btn-label">Send Message</span>
+            <span class="btn-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg></span>
+            <div class="btn-gooey-bg">
+              <div class="gooey-blob-1"></div>
+              <div class="gooey-blob-2"></div>
+              <div class="gooey-blob-3"></div>
+            </div>
+            <span class="btn-ripple"></span>
+          </button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════
+     FOOTER
+═══════════════════════════════════════════ -->
+<footer class="footer">
+  <div class="footer-top">
+    <div class="footer-brand">
+      <span class="footer-logo">M<span class="gold">S</span></span>
+      <p class="footer-motto">"Today's ideas are tomorrow's innovations."</p>
+    </div>
+    <div class="footer-cols">
+      <div class="footer-col">
+        <h4 class="fc-title">Navigate</h4>
+        <a href="#home"       class="fc-link">Home</a>
+        <a href="#about"      class="fc-link">About</a>
+        <a href="#experience" class="fc-link">Experience</a>
+        <a href="#projects"   class="fc-link">Projects</a>
+        <a href="#contact"    class="fc-link">Contact</a>
+      </div>
+      <div class="footer-col">
+        <h4 class="fc-title">Social</h4>
+        <a href="https://www.instagram.com/mayank._singh31/"        target="_blank" rel="noopener noreferrer" class="fc-link">Instagram</a>
+        <a href="https://www.snapchat.com/add/mayanksingh3.1"         target="_blank" rel="noopener noreferrer" class="fc-link">Snapchat</a>
+        <a href="https://www.linkedin.com/in/mayank-singh-b3b5b92b8/" target="_blank" rel="noopener noreferrer" class="fc-link">LinkedIn</a>
+        <a href="mailto:mayank.s.31r@gmail.com"                      class="fc-link">Email</a>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2026 <span class="gold">Mayank Singh</span> · B.Tech CSE · LMCST, Jodhpur, Rajasthan</p>
+    <p class="footer-build">Built with ❤️ &amp; ☕ — Pure HTML, CSS, JS</p>
+  </div>
+  <div class="footer-glow" aria-hidden="true"></div>
+</footer>
+
+<!-- Back To Top -->
+<button class="btt" id="btt" aria-label="Back to top">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+</button>
+
+<!-- SVG Filter for Gooey Effect -->
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" style="display: block; height: 0; width: 0;">
+  <defs>
+    <filter id="gooey">
+      <feGaussianBlur in="SourceGraphic" stdDeviation="6" result="blur" />
+      <feColorMatrix in="blur" mode="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 18 -8" result="goo" />
+      <feComposite in="SourceGraphic" in2="goo" operator="atop" />
+    </filter>
+  </defs>
+</svg>
+
+<script src="script.js"></script>
+</body>
+</html>
